@@ -73,3 +73,8 @@ body.painel-aberto {
   background: transparent;
   cursor: pointer;
 }
+
+footer {
+  padding: 24px;
+  margin: 10px;
+}
