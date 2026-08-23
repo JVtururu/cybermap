@@ -18,8 +18,7 @@ async function carregarMapa() {
   });
 }
 
-function mostrarInfo(sala) { 
-
+function mostrarInfo(sala) {
   document.getElementById('painel-titulo').textContent = sala.nome;
   document.getElementById('painel-estacao1').textContent = sala.estacao1;
   document.getElementById('painel-resumo1').textContent = sala.resumo1;
@@ -33,7 +32,13 @@ function mostrarInfo(sala) {
   document.getElementById('painel-resumo4').textContent = sala.resumo4;
 
   document.getElementById('painel-info').classList.remove('escondido');
+  document.body.classList.add('painel-aberto');
 }
+
+document.getElementById('fechar-painel').addEventListener('click', () => {
+  document.getElementById('painel-info').classList.add('escondido');
+  document.body.classList.remove('painel-aberto');
+});
 
 document.getElementById('fechar-painel').addEventListener('click', () => {
   document.getElementById('painel-info').classList.add('escondido');
@@ -53,7 +58,7 @@ new QRCode(document.getElementById("qrcode"), {
 })();
 
 
-/* FALLBACK
+/* FALLBACK */
 async function carregarSalas() {
   try {
     const resposta = await fetch('salas.json', { signal: AbortSignal.timeout(3000) });
@@ -65,4 +70,3 @@ async function carregarSalas() {
     salas = cache ? JSON.parse(cache) : [];
   }
 }
-  */

@@ -1,17 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+h1 {
+  color: #003540;              /* Cor do texto */
+  font-size: 50px;          /* Tamanho */
+  font-family: "Montserrat", sans-serif; /* Fonte */
+  text-align: center;       /* Alinhamento */
+  font-weight: bold;        /* Espessura */
+    
+  padding: 10px;            /* Espaçamento interno */
+  margin: 20px;             /* Espaçamento externo */
+}
 
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-right: 0;
+  transition: margin-right 0.3s ease;
+  /*margin-right: 320px;  reserva o espaço do painel lateral */
+}
+
+body.painel-aberto {
+  margin-right: 350px;
+}
 
 /*parte importante pros tablets*/
-
 .sala-clicavel { cursor: pointer; transition: fill 0.2s; }
-.sala-clicavel:hover, .sala-clicavel:active { fill: #4f46e5; }
+.sala-clicavel:hover, .sala-clicavel:active { fill: #003540; }
 
 #painel-info {
+  color: #003540;              /* Cor do texto */
+  font-size: 50px;          /* Tamanho */
+  font-family: "Montserrat", sans-serif; /* Fonte */
+  text-align: center;       /* Alinhamento */
+  font-weight: bold;        /* Espessura */
+    
+  padding: 30px;            /* Espaçamento interno */
+  margin: 20px;             /* Espaçamento externo */
+
+  
+
   position: fixed;
-  bottom: 0; left: 0; right: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 500px;
   background: white;
-  padding: 24px;
-  box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+  /*padding: 24px;*/
+  box-shadow: -4px 0 12px rgba(0,0,0,0.15);
   font-size: 1.2rem;
+  overflow-y: auto;
 }
 .escondido { display: none; }
+
+#fechar-painel {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
