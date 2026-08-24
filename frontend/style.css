@@ -45,7 +45,7 @@ body.painel-aberto {
   font-weight: bold;        /* Espessura */
     
   padding: 30px;            /* Espaçamento interno */
-  margin: 20px;             /* Espaçamento externo */
+  margin: 30px;             /* Espaçamento externo */
 
   
 
@@ -60,6 +60,11 @@ body.painel-aberto {
   font-size: 1.2rem;
   overflow-y: auto;
 }
+
+#painel-info p {
+  white-space: pre-line;
+}
+
 .escondido { display: none; }
 
 #fechar-painel {

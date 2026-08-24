@@ -3,7 +3,7 @@
     "id": "sala-1",
     "nome": "Sala 01",
     "estacao1": "Robótica",
-    "resumo1": "",
+    "resumo1": "Apresentação dinâmica das equipes competitivas de robótica do SESI Paulista.\nFuncionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
 
@@ -17,7 +17,7 @@
     "id": "sala-2",
     "nome": "Sala 02",
     "estacao1": "Iniciação Científica",
-    "resumo1": "",
+    "resumo1": "Estação volt",
     "estacao2": "",
     "resumo2": "",
 
@@ -31,7 +31,7 @@
     "id": "sala-3",
     "nome": "Sala 03",
     "estacao1": "Ondas que Transformam",
-    "resumo1": "",
+    "resumo1": "Do Som ao Movimento",
     "estacao2": "",
     "resumo2": "",
     
@@ -39,7 +39,7 @@
     "estacao3": "Arte que Denuncia, Arte que Transforma.",
     "resumo3": "",
     "estacao4": "Entre Paredes e Preconceitos",
-    "resumo4": ""
+    "resumo4": "Quando o lar e a sociedade ferem"
   },
   {
     "id": "sala-4",
@@ -59,7 +59,7 @@
     "id": "sala-5",
     "nome": "Sala 05",
     "estacao1": "Mosaico Brasileiro",
-    "resumo1": "",
+    "resumo1": "Migrações, Desafios, Diversidade Cultural e Construção de Identidades",
     "estacao2": "",
     "resumo2": "",
     
@@ -73,8 +73,8 @@
     "id": "sala-6",
     "nome": "Sala 06",
     "estacao1": "Do Rei do Baião às vozes do século XXI",
-    "resumo1": "",
-    "estacao2": "",
+    "resumo1": "Pernambuco canta, resiste e mantém viva a sua própria história",
+    "estacao2": "Mobilidade e acessibilidade na cidade do Paulista",
     "resumo2": "",
     
     "nome2": "",
@@ -87,13 +87,13 @@
     "id": "sala-7-11",
     "nome": "Sala 07",
     "estacao1": "Linha do Tempo das figuras planas",
-    "resumo1": "",
+    "resumo1": "Construindo valores para vida em sociedade",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "Sala 11",
     "estacao3": "Tabuleiro Humano",
-    "resumo3": "",
+    "resumo3": "Evolução histórica dos direitos civis, cultura e valores em sociedade.",
     "estacao4": "Mitos e Lendas",
     "resumo4": ""
   },
@@ -102,8 +102,8 @@
     "nome": "Sala 08",
     "estacao1": "Extinção e Evolução",
     "resumo1": "",
-    "estacao2": "",
-    "resumo2": "",
+    "estacao2": "Horta Escolar",
+    "resumo2": "que influencia no micro clima do ambiente escolar e soliedariedade",
     
     "nome2": "Sala 12",
     "estacao3": "A arte de contar o mundo",
@@ -115,13 +115,13 @@
     "id": "sala-9-13",
     "nome": "Sala 09",
     "estacao1": "Paulista em transformação",
-    "resumo1": "",
+    "resumo1": "Desafios urbanos e qualidade de vida",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "Sala 13",
     "estacao3": "Um Brasil, muitas Culturas",
-    "resumo3": "",
+    "resumo3": "A DIVERSIDADE REGIONAL EM FESTA",
     "estacao4": "",
     "resumo4": ""
   },
@@ -129,7 +129,7 @@
     "id": "sala-10-14",
     "nome": "Sala 10",
     "estacao1": "Inglês ao Redor do Mundo",
-    "resumo1": "",
+    "resumo1": "Compreendendo a Diversidade Linguística: Inglês Americano x Inglês Britânico",
     "estacao2": "",
     "resumo2": "",
     
@@ -146,7 +146,7 @@
     "id": "sala-15",
     "nome": "Sala 15",
     "estacao1": "Da História às Arquibancadas",
-    "resumo1": "",
+    "resumo1": "Racismo, Misoginia e Discursos de Ódio",
     "estacao2": "",
     "resumo2": "",
     
