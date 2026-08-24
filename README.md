@@ -6,6 +6,12 @@ Aplicação web interativa para orientar visitantes pela planta baixa da escola.
 
 O Cybermap combina um frontend leve e um servidor Node.js para disponibilizar o mapa clicável em uma rede local. Ao selecionar uma sala ou estação, o visitante pode consultar as informações disponíveis no mapa sem precisar de um computador convencional.
 
+## Acesso online
+
+A versão publicada do sistema está disponível em:
+
+[http://cybermap-32m3.onrender.com/](http://cybermap-32m3.onrender.com/)
+
 ## Tecnologias
 
 - **HTML, CSS e JavaScript** — interface do mapa interativo
