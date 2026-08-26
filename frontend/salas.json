@@ -2,8 +2,8 @@
   {
     "id": "sala-1",
     "nome": "Sala 01",
-    "estacao1": "Robótica",
-    "resumo1": "Apresentação dinâmica das equipes competitivas de robótica do SESI Paulista.\nFuncionamento: Manhã e Tarde",
+    "estacao1": "Estação Robótica",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
 
@@ -16,8 +16,8 @@
   {
     "id": "sala-2",
     "nome": "Sala 02",
-    "estacao1": "Iniciação Científica",
-    "resumo1": "Estação volt",
+    "estacao1": "Estação Iniciação Científica",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
 
@@ -31,21 +31,21 @@
     "id": "sala-3",
     "nome": "Sala 03",
     "estacao1": "Ondas que Transformam",
-    "resumo1": "Do Som ao Movimento",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "",
     "estacao3": "Arte que Denuncia, Arte que Transforma.",
-    "resumo3": "",
+    "resumo3": "Funcionamento: Manhã e Tarde",
     "estacao4": "Entre Paredes e Preconceitos",
-    "resumo4": "Quando o lar e a sociedade ferem"
+    "resumo4": "Funcionamento: Manhã e Tarde"
   },
   {
     "id": "sala-4",
     "nome": "Sala 04",
-    "estacao1": "Projeto ORION",
-    "resumo1": "",
+    "estacao1": "Estação SENAI",
+    "resumo1": "Projeto Orion e outros projetos do curso SENAI.\n\nFuncionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
     
@@ -59,7 +59,7 @@
     "id": "sala-5",
     "nome": "Sala 05",
     "estacao1": "Mosaico Brasileiro",
-    "resumo1": "Migrações, Desafios, Diversidade Cultural e Construção de Identidades",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
     
@@ -73,9 +73,9 @@
     "id": "sala-6",
     "nome": "Sala 06",
     "estacao1": "Do Rei do Baião às vozes do século XXI",
-    "resumo1": "Pernambuco canta, resiste e mantém viva a sua própria história",
-    "estacao2": "Mobilidade e acessibilidade na cidade do Paulista",
-    "resumo2": "",
+    "resumo1": "Funcionamento: Manhã e Tarde",
+    "estacao2": "English Is Already Here",
+    "resumo2": "Funcionamento: Tarde",
     
     "nome2": "",
     "estacao3": "",
@@ -87,27 +87,27 @@
     "id": "sala-7-11",
     "nome": "Sala 07",
     "estacao1": "Linha do Tempo das figuras planas",
-    "resumo1": "Construindo valores para vida em sociedade",
+    "resumo1": "Funcionamento: Tarde",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "Sala 11",
     "estacao3": "Tabuleiro Humano",
-    "resumo3": "Evolução histórica dos direitos civis, cultura e valores em sociedade.",
+    "resumo3": "Funcionamento: Tarde",
     "estacao4": "Mitos e Lendas",
-    "resumo4": ""
+    "resumo4": "Funcionamento: Manhã"
   },
   {
     "id": "sala-8-12",
     "nome": "Sala 08",
-    "estacao1": "Extinção e Evolução",
-    "resumo1": "",
-    "estacao2": "Horta Escolar",
-    "resumo2": "que influencia no micro clima do ambiente escolar e soliedariedade",
+    "estacao1": "Extinção e Evolução do Autismo",
+    "resumo1": "Funcionamento: Manhã",
+    "estacao2": "",
+    "resumo2": "",
     
     "nome2": "Sala 12",
     "estacao3": "A arte de contar o mundo",
-    "resumo3": "",
+    "resumo3": "Funcionamento: Manhã e Tarde",
     "estacao4": "",
     "resumo4": ""
   },
@@ -115,13 +115,13 @@
     "id": "sala-9-13",
     "nome": "Sala 09",
     "estacao1": "Paulista em transformação",
-    "resumo1": "Desafios urbanos e qualidade de vida",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "Sala 13",
     "estacao3": "Um Brasil, muitas Culturas",
-    "resumo3": "A DIVERSIDADE REGIONAL EM FESTA",
+    "resumo3": "Funcionamento: Tarde",
     "estacao4": "",
     "resumo4": ""
   },
@@ -129,13 +129,13 @@
     "id": "sala-10-14",
     "nome": "Sala 10",
     "estacao1": "Inglês ao Redor do Mundo",
-    "resumo1": "Compreendendo a Diversidade Linguística: Inglês Americano x Inglês Britânico",
+    "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "Sala 14",
-    "estacao3": "Horta Solidária",
-    "resumo3": "",
+    "estacao3": "Horta Escolar",
+    "resumo3": "Funcionamento: Manhã e Tarde",
     "estacao4": "",
     "resumo4": ""
   },
@@ -146,9 +146,9 @@
     "id": "sala-15",
     "nome": "Sala 15",
     "estacao1": "Da História às Arquibancadas",
-    "resumo1": "Racismo, Misoginia e Discursos de Ódio",
-    "estacao2": "",
-    "resumo2": "",
+    "resumo1": "Funcionamento: Manhã e Tarde",
+    "estacao2": "Galeria de Arte",
+    "resumo2": "Funcionamento: Tarde",
     
     "nome2": "",
     "estacao3": "",
@@ -160,7 +160,35 @@
     "id": "sala-16",
     "nome": "Sala 16",
     "estacao1": "Planetário",
+    "resumo1": "Funcionamento: Manhã e Tarde",
+    "estacao2": "",
+    "resumo2": "",
+    
+    "nome2": "",
+    "estacao3": "",
+    "resumo3": "",
+    "estacao4": "",
+    "resumo4": ""
+  },
+  {
+    "id": "campo",
+    "nome": "Campo de futebol",
+    "estacao1": "Lançamento de foguetes",
     "resumo1": "",
+    "estacao2": "",
+    "resumo2": "",
+    
+    "nome2": "",
+    "estacao3": "",
+    "resumo3": "",
+    "estacao4": "",
+    "resumo4": ""
+  },
+  {
+    "id": "estacionamento",
+    "nome": "Estacionamento",
+    "estacao1": "Mobilidade e acessibilidade na cidade do Paulista",
+    "resumo1": "Funcionamento: Manhã",
     "estacao2": "",
     "resumo2": "",
     
