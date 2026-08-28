@@ -40,17 +40,19 @@ document.getElementById('fechar-painel').addEventListener('click', () => {
   document.body.classList.remove('painel-aberto');
 });
 
+/*
 document.getElementById('fechar-painel').addEventListener('click', () => {
   document.getElementById('painel-info').classList.add('escondido');
 });
-
-/* Gera o QR Code apontando para o link público do site (preencher depois do deploy na Opção B)
-new QRCode(document.getElementById("qrcode"), {
-  text: "https://SEU-SITE.netlify.app",
-  width: 150,
-  height: 150
-});
 */
+
+/* Gera o QR Code apontando para o link público do site (preencher depois do deploy na Opção B) */
+
+new QRCode(document.getElementById("qrcode"), {
+  text: "https://cybermap-32m3.onrender.com",
+  width: 175,
+  height: 175
+});
 
 (async () => {
   await carregarSalas();
@@ -58,7 +60,7 @@ new QRCode(document.getElementById("qrcode"), {
 })();
 
 
-/* FALLBACK */
+/* FALLBACK
 async function carregarSalas() {
   try {
     const resposta = await fetch('salas.json', { signal: AbortSignal.timeout(3000) });
@@ -70,3 +72,4 @@ async function carregarSalas() {
     salas = cache ? JSON.parse(cache) : [];
   }
 }
+*/

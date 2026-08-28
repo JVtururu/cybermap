@@ -2,10 +2,10 @@
   {
     "id": "sala-1",
     "nome": "Sala 01",
-    "estacao1": "Estação Robótica",
+    "estacao1": "Estação de Iniciação Científica",
     "resumo1": "Funcionamento: Manhã e Tarde",
-    "estacao2": "",
-    "resumo2": "",
+    "estacao2": " Estação OBFQMAT",
+    "resumo2": "Funcionamento: Manhã",
 
     "nome2": "",
     "estacao3": "",
@@ -16,7 +16,7 @@
   {
     "id": "sala-2",
     "nome": "Sala 02",
-    "estacao1": "Estação Iniciação Científica",
+    "estacao1": "Estação Robótica",
     "resumo1": "Funcionamento: Manhã e Tarde",
     "estacao2": "",
     "resumo2": "",
@@ -30,24 +30,24 @@
   {
     "id": "sala-3",
     "nome": "Sala 03",
-    "estacao1": "Ondas que Transformam",
-    "resumo1": "Funcionamento: Manhã e Tarde",
+    "estacao1": "Arte que Denuncia, Arte que Transforma",
+    "resumo1": "Entre Paredes e Preconceitos: Quando o Lar e a Sociedade Ferem\n\nFuncionamento: Manhã",
     "estacao2": "",
     "resumo2": "",
     
     "nome2": "",
-    "estacao3": "Arte que Denuncia, Arte que Transforma.",
-    "resumo3": "Funcionamento: Manhã e Tarde",
-    "estacao4": "Entre Paredes e Preconceitos",
-    "resumo4": "Funcionamento: Manhã e Tarde"
+    "estacao3": "",
+    "resumo3": "",
+    "estacao4": "",
+    "resumo4": ""
   },
   {
     "id": "sala-4",
     "nome": "Sala 04",
     "estacao1": "Estação SENAI",
-    "resumo1": "Projeto Orion e outros projetos do curso SENAI.\n\nFuncionamento: Manhã e Tarde",
-    "estacao2": "",
-    "resumo2": "",
+    "resumo1": "Projeto Orion e projetos do curso técnico de Desenvolvimento de Sistemas.\n\nFuncionamento: Manhã e Tarde",
+    "estacao2": "Estação EJA",
+    "resumo2": "Funcionamento: Manhã e Tarde",
     
     "nome2": "",
     "estacao3": "",
@@ -74,8 +74,8 @@
     "nome": "Sala 06",
     "estacao1": "Do Rei do Baião às vozes do século XXI",
     "resumo1": "Funcionamento: Manhã e Tarde",
-    "estacao2": "English Is Already Here",
-    "resumo2": "Funcionamento: Tarde",
+    "estacao2": "",
+    "resumo2": "",
     
     "nome2": "",
     "estacao3": "",
@@ -88,8 +88,8 @@
     "nome": "Sala 07",
     "estacao1": "Linha do Tempo das figuras planas",
     "resumo1": "Funcionamento: Tarde",
-    "estacao2": "",
-    "resumo2": "",
+    "estacao2": "Um Brasil, Muitas Culturas",
+    "resumo2": "Funcionamento: Manhã",
     
     "nome2": "Sala 11",
     "estacao3": "Tabuleiro Humano",
@@ -100,7 +100,7 @@
   {
     "id": "sala-8-12",
     "nome": "Sala 08",
-    "estacao1": "Extinção e Evolução do Autismo",
+    "estacao1": "Estação Biologia",
     "resumo1": "Funcionamento: Manhã",
     "estacao2": "",
     "resumo2": "",
@@ -120,8 +120,8 @@
     "resumo2": "",
     
     "nome2": "Sala 13",
-    "estacao3": "Um Brasil, muitas Culturas",
-    "resumo3": "Funcionamento: Tarde",
+    "estacao3": "Ondas que Transformam",
+    "resumo3": "Funcionamento: Manhã e Tarde",
     "estacao4": "",
     "resumo4": ""
   },
@@ -130,11 +130,11 @@
     "nome": "Sala 10",
     "estacao1": "Inglês ao Redor do Mundo",
     "resumo1": "Funcionamento: Manhã e Tarde",
-    "estacao2": "",
-    "resumo2": "",
+    "estacao2": "English Is Already Here",
+    "resumo2": "Funcionamento: Tarde",
     
     "nome2": "Sala 14",
-    "estacao3": "Horta Escolar",
+    "estacao3": "Estação Biologia",
     "resumo3": "Funcionamento: Manhã e Tarde",
     "estacao4": "",
     "resumo4": ""
@@ -147,8 +147,8 @@
     "nome": "Sala 15",
     "estacao1": "Da História às Arquibancadas",
     "resumo1": "Funcionamento: Manhã e Tarde",
-    "estacao2": "Galeria de Arte",
-    "resumo2": "Funcionamento: Tarde",
+    "estacao2": "",
+    "resumo2": "",
     
     "nome2": "",
     "estacao3": "",
@@ -160,7 +160,7 @@
     "id": "sala-16",
     "nome": "Sala 16",
     "estacao1": "Planetário",
-    "resumo1": "Funcionamento: Manhã e Tarde",
+    "resumo1": "Funcionamento: Tarde",
     "estacao2": "",
     "resumo2": "",
     
@@ -174,7 +174,7 @@
     "id": "campo",
     "nome": "Campo de futebol",
     "estacao1": "Lançamento de foguetes",
-    "resumo1": "",
+    "resumo1": "Funcionamento: Tarde",
     "estacao2": "",
     "resumo2": "",
     
@@ -185,8 +185,8 @@
     "resumo4": ""
   },
   {
-    "id": "estacionamento",
-    "nome": "Estacionamento",
+    "id": "corredorsala7",
+    "nome": "Corredor da Sala 07",
     "estacao1": "Mobilidade e acessibilidade na cidade do Paulista",
     "resumo1": "Funcionamento: Manhã",
     "estacao2": "",
