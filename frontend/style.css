@@ -31,12 +31,12 @@ body {
   transition: margin-right 0.3s ease;
   /*margin-right: 320px;  reserva o espaço do painel lateral */
 }
-/*
+
 #mapa-container svg {
   width: 100%;
   height: auto;
   display: block;
-}*/
+}
 
 body.painel-aberto {
   margin-right: 350px;
@@ -92,7 +92,7 @@ body.painel-aberto {
   background: transparent;
   cursor: pointer;
 }
-/*
+
 @media (max-width: 768px) {
   body {
     margin-right: 0 !important;
@@ -116,7 +116,7 @@ body.painel-aberto {
     margin-right: 0;
   }
 }
-*/
+
 #qrcode {
   position: fixed;
   bottom: 16px;
